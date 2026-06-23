@@ -1,0 +1,27 @@
+{
+    "name": "quendistudio/monitoring",
+    "version": "1.2.0",
+    "type": "winter-plugin",
+    "description": "Report Winter CMS exceptions to a configurable HTTP webhook",
+    "homepage": "https://github.com/quendistudio/monitoring",
+    "support": {
+        "issues": "https://github.com/quendistudio/monitoring/issues",
+        "source": "https://github.com/quendistudio/monitoring"
+    },
+    "keywords": ["wintercms", "quendistudio", "monitoring", "webhook", "exceptions"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Quendi Lamaud",
+            "email": "github@quendistudio.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Quendistudio\\Monitoring\\": ""
+        }
+    }
+}

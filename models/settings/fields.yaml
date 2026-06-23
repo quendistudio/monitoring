@@ -1,0 +1,129 @@
+# ===================================
+#  Quendistudio.Monitoring — réglages
+# ===================================
+
+tabs:
+    icons:
+        quendistudio.monitoring::lang.settings.tab_general: icon-cog
+        quendistudio.monitoring::lang.settings.tab_behavior: icon-sliders
+        quendistudio.monitoring::lang.settings.tab_development: icon-flask
+        quendistudio.monitoring::lang.settings.tab_documentation: icon-book
+    fields:
+        enabled:
+            label: quendistudio.monitoring::lang.fields.enabled.label
+            comment: quendistudio.monitoring::lang.fields.enabled.comment
+            type: switch
+            default: false
+            tab: quendistudio.monitoring::lang.settings.tab_general
+
+        site_id:
+            label: quendistudio.monitoring::lang.fields.site_id.label
+            comment: quendistudio.monitoring::lang.fields.site_id.comment
+            type: text
+            span: left
+            default: mywebsite-www
+            tab: quendistudio.monitoring::lang.settings.tab_general
+
+        site_url:
+            label: quendistudio.monitoring::lang.fields.site_url.label
+            comment: quendistudio.monitoring::lang.fields.site_url.comment
+            type: text
+            span: right
+            placeholder: https://www.mywebsite.com
+            tab: quendistudio.monitoring::lang.settings.tab_general
+
+        webhook_url:
+            label: quendistudio.monitoring::lang.fields.webhook_url.label
+            comment: quendistudio.monitoring::lang.fields.webhook_url.comment
+            type: text
+            span: full
+            tab: quendistudio.monitoring::lang.settings.tab_general
+
+        webhook_secret:
+            label: quendistudio.monitoring::lang.fields.webhook_secret.label
+            comment: quendistudio.monitoring::lang.fields.webhook_secret.comment
+            type: sensitive
+            span: full
+            tab: quendistudio.monitoring::lang.settings.tab_general
+
+        dedupe_minutes:
+            label: quendistudio.monitoring::lang.fields.dedupe_minutes.label
+            comment: quendistudio.monitoring::lang.fields.dedupe_minutes.comment
+            type: number
+            default: 15
+            span: left
+            tab: quendistudio.monitoring::lang.settings.tab_behavior
+
+        http_timeout:
+            label: quendistudio.monitoring::lang.fields.http_timeout.label
+            comment: quendistudio.monitoring::lang.fields.http_timeout.comment
+            type: number
+            default: 10
+            span: right
+            tab: quendistudio.monitoring::lang.settings.tab_behavior
+
+        logs_tail_lines:
+            label: quendistudio.monitoring::lang.fields.logs_tail_lines.label
+            comment: quendistudio.monitoring::lang.fields.logs_tail_lines.comment
+            type: number
+            default: 80
+            span: left
+            tab: quendistudio.monitoring::lang.settings.tab_behavior
+
+        max_trace_chars:
+            label: quendistudio.monitoring::lang.fields.max_trace_chars.label
+            comment: quendistudio.monitoring::lang.fields.max_trace_chars.comment
+            type: number
+            default: 8000
+            span: right
+            tab: quendistudio.monitoring::lang.settings.tab_behavior
+
+        max_logs_tail_chars:
+            label: quendistudio.monitoring::lang.fields.max_logs_tail_chars.label
+            comment: quendistudio.monitoring::lang.fields.max_logs_tail_chars.comment
+            type: number
+            default: 16000
+            span: left
+            tab: quendistudio.monitoring::lang.settings.tab_behavior
+
+        log_file:
+            label: quendistudio.monitoring::lang.fields.log_file.label
+            comment: quendistudio.monitoring::lang.fields.log_file.comment
+            type: text
+            span: right
+            placeholder: storage/logs/system.log
+            tab: quendistudio.monitoring::lang.settings.tab_behavior
+
+        report_console:
+            label: quendistudio.monitoring::lang.fields.report_console.label
+            comment: quendistudio.monitoring::lang.fields.report_console.comment
+            type: switch
+            default: false
+            tab: quendistudio.monitoring::lang.settings.tab_behavior
+
+        verify_ssl:
+            label: quendistudio.monitoring::lang.fields.verify_ssl.label
+            comment: quendistudio.monitoring::lang.fields.verify_ssl.comment
+            type: switch
+            default: false
+            tab: quendistudio.monitoring::lang.settings.tab_behavior
+
+        allow_test_route:
+            label: quendistudio.monitoring::lang.fields.allow_test_route.label
+            comment: quendistudio.monitoring::lang.fields.allow_test_route.comment
+            type: switch
+            default: false
+            tab: quendistudio.monitoring::lang.settings.tab_development
+
+        _test_hint:
+            type: partial
+            path: $/quendistudio/monitoring/models/settings/_test_hint.htm
+            span: full
+            tab: quendistudio.monitoring::lang.settings.tab_development
+
+        _documentation:
+            type: partial
+            path: $/quendistudio/monitoring/models/settings/_documentation.htm
+            span: full
+            cssClass: monitoring-documentation-field
+            tab: quendistudio.monitoring::lang.settings.tab_documentation

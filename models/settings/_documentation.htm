@@ -1,0 +1,10 @@
+<?php
+$readmeHtml = app(\Quendistudio\Monitoring\Classes\ReadmeRenderer::class)->render();
+?>
+<div class="plugin-details-content">
+    <?php if ($readmeHtml): ?>
+        <?= $readmeHtml ?>
+    <?php else: ?>
+        <p><?= e(trans('quendistudio.monitoring::lang.settings.documentation_missing')) ?></p>
+    <?php endif ?>
+</div>

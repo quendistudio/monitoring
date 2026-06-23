@@ -1,0 +1,18 @@
+1.0.0:
+    - Initial release of Quendistudio.Monitoring
+    - Cursor Automation webhook on exception.report
+    - Backend settings, deduplication, log tail reader
+    - Artisan command monitoring:testwebhook
+1.1.0:
+    - Rename cursor_webhook_* settings to generic webhook_url / webhook_secret
+    - rename_cursor_webhook_settings.php
+1.1.1:
+    - Translate French code comments to English
+1.1.2:
+    - Remove obsolete VCS repository instructions from README
+1.2.0:
+    - Hook exception.beforeReport (includes ApplicationException, ValidationException, etc.)
+    - Dedupe only after successful webhook delivery
+    - Webhook URL SSRF protection, log_file restricted to storage/logs/
+    - Docs winter:up, exception scope, sensitive payload data
+    - verify_ssl aligned with UI, User-Agent version, translated log message
